@@ -1,0 +1,1 @@
+export default function VendorPanel(){ return <div>Vendor Panel</div>; }
